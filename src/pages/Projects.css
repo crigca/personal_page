@@ -1,0 +1,47 @@
+/* =====================================================
+   PROJECTS PAGE
+   ===================================================== */
+.page-header { 
+  min-height: 40vh; 
+}
+
+/* =====================================================
+   PROJECT CARDS
+   ===================================================== */
+.cards { 
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+}
+
+.card { 
+  border: 1px solid var(--line); 
+  padding: 18px; 
+  background: #121212; 
+  transition: all 0.3s;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,255,65,0.1);
+}
+
+.card h3 { 
+  margin: 0 0 6px; 
+  color: var(--text); 
+}
+
+.tech { 
+  display: flex; 
+  gap: 8px; 
+  flex-wrap: wrap; 
+  margin-top: 10px; 
+}
+
+.tag { 
+  font-size: 10px; 
+  border: 1px solid var(--line); 
+  padding: 3px 6px; 
+  color: var(--accent); 
+  text-transform: uppercase; 
+  letter-spacing: 1px; 
+}

@@ -1,0 +1,56 @@
+/* =====================================================
+   HOME PAGE
+   ===================================================== */
+header {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+  padding: 48px 20px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.inside-bg {
+  /* Background effect can be added here if needed */
+}
+
+.subtitle { 
+  color: var(--accent); 
+  margin: 0 0 8px; 
+  font-size: 18px;
+}
+
+.lead { 
+  max-width: 680px; 
+  margin: 0 auto 24px; 
+  line-height: 1.6; 
+}
+
+/* =====================================================
+   ABOUT SECTION
+   ===================================================== */
+.about { 
+  grid-template-columns: 1fr 1fr; 
+  align-items: start; 
+}
+
+.skills { 
+  display: grid; 
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 8px; 
+  margin-top: 12px; 
+}
+
+.skill { 
+  border-left: 2px solid var(--accent); 
+  padding: 8px 10px; 
+  background: rgba(0,255,65,.05); 
+  color: var(--text); 
+  transition: all 0.3s;
+}
+
+.skill:hover {
+  background: rgba(0,255,65,.1);
+  transform: translateX(3px);
+}

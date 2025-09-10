@@ -1,0 +1,31 @@
+/* =====================================================
+   FOOTER
+   ===================================================== */
+footer { 
+  text-align: center; 
+  padding: 48px 20px; 
+  border-top: 1px solid var(--line);
+  background: var(--bg); 
+}
+
+.social-links { 
+  display: flex; 
+  gap: 1rem; 
+  justify-content: center; 
+  margin-top: 0.5rem; 
+}
+
+.social-links a { 
+  color: var(--muted); 
+  transition: color 0.3s; 
+}
+
+.social-links a:hover { 
+  color: var(--accent); 
+}
+
+.social-links svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}

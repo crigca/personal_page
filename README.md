@@ -1,46 +1,132 @@
-# Getting Started with Create React App
+# Portfolio React - Cristian Calvo
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Modern portfolio website built with React and TypeScript, featuring a dark Matrix-inspired design with smooth animations and interactive effects.
 
-## Available Scripts
+## 🛠️ Built With
 
-In the project directory, you can run:
+- **React 19** - Modern UI library
+- **TypeScript** - Type-safe development
+- **React Router DOM** - Client-side routing
+- **CSS3** - Custom properties, Grid, Flexbox
+- **Custom Hooks** - Reusable logic for effects
+- **Netlify Forms** - Contact form integration
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- ⚡ **Modern React Architecture** - Component-based with custom hooks
+- 🎯 **TypeScript** - Full type safety
+- 📱 **Responsive Design** - Mobile-first approach
+- ⌨️ **Typewriter Effect** - Animated title text
+- 🌐 **Language Selector** - EN/ES switching with notifications
+- 📧 **Contact Form** - Integrated with Netlify Forms
+- 🔴 **Scanline Animation** - Matrix-style visual effects
+- 🚀 **Fast Loading** - Optimized performance
+- 🎨 **Matrix Theme** - Dark, minimalist design inspired by INSIDE game
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 📁 Project Structure
 
-### `npm test`
+```
+src/
+├── components/
+│   ├── Layout/           # Navigation, Footer, Scanline
+│   ├── UI/              # Reusable UI components
+│   └── Forms/           # Contact form
+├── pages/               # Route components
+├── hooks/               # Custom React hooks
+├── styles/              # CSS modules and globals
+└── App.tsx              # Main app with routing
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Getting Started
 
-### `npm run build`
+### Prerequisites
+- Node.js (v16 or higher)
+- npm or yarn
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/crigca/personalweb-react
+   cd personalweb-react
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-### `npm run eject`
+3. **Start development server**
+   ```bash
+   npm start
+   ```
+   
+   Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📋 Available Scripts
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+- `npm start` - Runs development server
+- `npm run build` - Creates production build
+- `npm test` - Runs test suite
+- `npm run eject` - Ejects from Create React App (irreversible)
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## 🎨 Key Components
 
-## Learn More
+### Custom Hooks
+- `useTypewriter` - Animated typing effect
+- `useLanguage` - Language switching with persistence
+- `useMatrixNotification` - Toast notifications system
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Layout Components  
+- `Navigation` - Responsive navigation with active states
+- `Footer` - Social links
+- `Scanline` - Matrix-style scanning effect
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Pages
+- `Home` - Hero section with about information
+- `Projects` - Portfolio showcase
+- `Contact` - Contact form
+- `Resume` - CV download and skills overview
+
+## 🌐 Deployment
+
+The app is ready to be deployed to any static hosting service:
+
+- **Netlify** (Recommended for forms)
+- **Vercel**
+- **GitHub Pages**
+- **AWS S3 + CloudFront**
+
+## 🔧 Customization
+
+### Colors (CSS Variables)
+```css
+:root {
+  --bg: #0b0b0b;        /* Background */
+  --panel: #171717;     /* Panels */
+  --text: #dcdcdc;      /* Text */
+  --muted: #a0a0a0;     /* Muted text */
+  --line: #2b2b2b;      /* Borders */
+  --accent: #00ff41;    /* Matrix green */
+}
+```
+
+### Adding New Pages
+1. Create component in `src/pages/`
+2. Add route in `App.tsx`
+3. Update navigation in `Navigation.tsx`
+
+## 👤 Author
+
+**Cristian Calvo**
+- GitHub: [@crigca](https://github.com/crigca)
+- LinkedIn: [cristian-calvo80](https://www.linkedin.com/in/cristian-calvo80)
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).

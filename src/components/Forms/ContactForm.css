@@ -1,0 +1,43 @@
+/* =====================================================
+   CONTACT FORM
+   ===================================================== */
+
+.contact-form { 
+  max-width: 680px; 
+  margin: 0 auto; 
+}
+
+.contact-form .row { 
+  display: grid; 
+  gap: 6px; 
+  margin-bottom: 14px; 
+}
+
+.contact-form label {
+  color: var(--text);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  background: #0f0f0f;
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 10px 12px;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(0,255,65,.12);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
