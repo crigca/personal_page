@@ -1,5 +1,5 @@
 import React from 'react';
-import useLanguage from '../../hooks/useLanguage';
+import { useLanguage } from '../../contexts/LanguageContext';
 import './LanguageSelector.css';
 
 const LanguageSelector: React.FC = () => {

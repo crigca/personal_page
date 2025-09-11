@@ -1,11 +1,19 @@
 import React from 'react';
 import useTypewriter from '../hooks/useTypewriter';
+import useTranslation from '../hooks/useTranslation';
 import './Home.css';
 
 const Home: React.FC = () => {
+  const { t, currentLang } = useTranslation();
+  
+  const typewriterText = currentLang === 'es' 
+    ? "Hola, Mi nombre es Cristian" 
+    : "Hi, My name is Cristian";
+    
   const { displayText, isTyping } = useTypewriter({ 
-    text: "Hi, My name is Cristian", 
-    speed: 100 
+    text: typewriterText, 
+    speed: 100,
+    key: currentLang // Esta key forza el reinicio cuando cambia el idioma
   });
 
   return (
@@ -16,25 +24,26 @@ const Home: React.FC = () => {
           <h1 className={isTyping ? 'typewriter-cursor' : ''}>
             {displayText}
           </h1>
-          <p className="subtitle">Full Stack Developer</p>
+          <p className="subtitle">{t('home.subtitle')}</p>
           <p className="lead">
-            I create scalable and maintainable digital solutions that balance 
-            simplicity, performance and long-term value.
+            {t('home.description')}
           </p>
         </div>
       </header>
 
       <section id="about">
-        <h2>About Me</h2>
+        <h2>{t('home.about.title')}</h2>
         <div className="wrap grid about">
           <div>
             <p>
-              I'm a fun, responsible, and realistic person, focused on processes and results. 
-              I like things clear and simple. I feel comfortable working in multidisciplinary teams, 
-              where I can learn and contribute from different perspectives. I'm curious, direct, 
-              and have a genuine interest in continuous improvement.
+              {t('home.about.text')}
             </p>
-            <p>Main Stack: TypeScript, React, Node, NestJS, PostgreSQL, AWS.</p>
+            <p>
+              {currentLang === 'es' 
+                ? 'Stack Principal: TypeScript, React, Node, NestJS, PostgreSQL, AWS.' 
+                : 'Main Stack: TypeScript, React, Node, NestJS, PostgreSQL, AWS.'
+              }
+            </p>
           </div>
           <div>
             <div className="skills">

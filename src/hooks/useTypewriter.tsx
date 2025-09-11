@@ -4,9 +4,10 @@ interface UseTypewriterOptions {
   text: string;
   speed?: number;
   startDelay?: number;
+  key?: string;
 }
 
-const useTypewriter = ({ text, speed = 100, startDelay = 0 }: UseTypewriterOptions) => {
+const useTypewriter = ({ text, speed = 100, startDelay = 0, key }: UseTypewriterOptions) => {
   const [displayText, setDisplayText] = useState('');
   const [isTyping, setIsTyping] = useState(false);
 
@@ -43,7 +44,7 @@ const useTypewriter = ({ text, speed = 100, startDelay = 0 }: UseTypewriterOptio
     return () => {
       if (timeoutId) clearTimeout(timeoutId);
     };
-  }, [text, speed, startDelay]);
+  }, [text, speed, startDelay, key]);
 
   return { displayText, isTyping };
 };

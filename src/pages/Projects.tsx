@@ -1,21 +1,24 @@
 import React from 'react';
+import useTranslation from '../hooks/useTranslation';
 import './Projects.css';
 
 const Projects: React.FC = () => {
+  const { t } = useTranslation();
+
   return (
     <>
       <header className="page-header">
         <div className="wrap">
-          <h1>Projects</h1>
-          <p className="lead">A brief selection of work and experiments...</p>
+          <h1>{t('projects.title')}</h1>
+          <p className="lead">{t('projects.description')}</p>
         </div>
       </header>
 
       <section>
         <div className="wrap grid cards">
           <article className="card">
-            <h3>Music Player + AI</h3>
-            <p>App that plays music from YouTube and generates AI images based on each song. Backend in NestJS. Includes a React form for user input/prompts.</p>
+            <h3>{t('projects.musicPlayer.title')}</h3>
+            <p>{t('projects.musicPlayer.description')}</p>
             <div className="tech">
               <span className="tag">React.js</span>
               <span className="tag">Nest.js</span>
@@ -25,8 +28,8 @@ const Projects: React.FC = () => {
           </article>
 
           <article className="card">
-            <h3>Check Manager</h3>
-            <p>Next.js app to register, track, and reconcile checks (issued/received) with SQL storage, statuses, due dates, and reports.</p>
+            <h3>{t('projects.checkManager.title')}</h3>
+            <p>{t('projects.checkManager.description')}</p>
             <div className="tech">
               <span className="tag">TypeScript</span>
               <span className="tag">MySql</span>
@@ -35,8 +38,8 @@ const Projects: React.FC = () => {
           </article>
 
           <article className="card">
-            <h3>Casino Backend</h3>
-            <p>TypeScript OOP backend that simulates a casino (roulette, slots, blackjack) , bankroll management, and testable services.</p>
+            <h3>{t('projects.casino.title')}</h3>
+            <p>{t('projects.casino.description')}</p>
             <div className="tech">
               <span className="tag">TypeScript</span>
               <span className="tag">OPP</span>
@@ -45,8 +48,8 @@ const Projects: React.FC = () => {
           </article>
 
           <article className="card">
-            <h3>E-commerce API</h3>
-            <p>RESTful API for an e-commerce platform with authentication, product management, shopping cart, and payment integration.</p>
+            <h3>{t('projects.ecommerce.title')}</h3>
+            <p>{t('projects.ecommerce.description')}</p>
             <div className="tech">
               <span className="tag">NestJS</span>
               <span className="tag">PostgreSQL</span>
@@ -56,8 +59,8 @@ const Projects: React.FC = () => {
           </article>
 
           <article className="card">
-            <h3>Task Management App</h3>
-            <p>Full-stack task management application with real-time updates, team collaboration, and deadline tracking.</p>
+            <h3>{t('projects.taskManager.title')}</h3>
+            <p>{t('projects.taskManager.description')}</p>
             <div className="tech">
               <span className="tag">React</span>
               <span className="tag">Socket.io</span>
@@ -67,8 +70,8 @@ const Projects: React.FC = () => {
           </article>
 
           <article className="card">
-            <h3>Weather Dashboard</h3>
-            <p>Interactive weather dashboard with location-based forecasts, charts, and weather alerts using external APIs.</p>
+            <h3>{t('projects.weather.title')}</h3>
+            <p>{t('projects.weather.description')}</p>
             <div className="tech">
               <span className="tag">Vue.js</span>
               <span className="tag">Chart.js</span>

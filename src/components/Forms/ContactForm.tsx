@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
 import useMatrixNotification from '../../hooks/useMatrixNotification';
+import useTranslation from '../../hooks/useTranslation';
 import './ContactForm.css';
 
 const ContactForm: React.FC = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { showNotification } = useMatrixNotification();
+  const { t } = useTranslation();
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -12,11 +14,11 @@ const ContactForm: React.FC = () => {
     const form = e.currentTarget;
     const formData = new FormData(form);
     const button = form.querySelector('button[type="submit"]') as HTMLButtonElement;
-    const originalText = button.textContent || 'Send Message';
+    const originalText = button.textContent || t('contact.form.send');
 
     setIsSubmitting(true);
     button.disabled = true;
-    button.textContent = 'TRANSMITTING...';
+    button.textContent = t('contact.form.sending');
     button.style.opacity = '0.7';
 
     try {
@@ -32,13 +34,13 @@ const ContactForm: React.FC = () => {
       });
 
       if (response.ok) {
-        showNotification('SUCCESS', 'Message transmitted successfully');
+        showNotification('SUCCESS', t('contact.form.success'));
         form.reset();
       } else {
-        showNotification('ERROR', 'Transmission failed');
+        showNotification('ERROR', t('contact.form.error'));
       }
     } catch (error) {
-      showNotification('ERROR', 'Connection lost');
+      showNotification('ERROR', t('contact.form.connectionError'));
     }
 
     setTimeout(() => {
@@ -58,27 +60,27 @@ const ContactForm: React.FC = () => {
         </p>
         
         <div className="row">
-          <label htmlFor="name">Name</label>
-          <input id="name" name="name" type="text" placeholder="Name " required />
+          <label htmlFor="name">{t('contact.form.name')}</label>
+          <input id="name" name="name" type="text" placeholder={t('contact.form.name')} required />
         </div>
 
         <div className="row">
-          <label htmlFor="email">Email</label>
-          <input id="email" name="email" type="email" placeholder="Email" required />
+          <label htmlFor="email">{t('contact.form.email')}</label>
+          <input id="email" name="email" type="email" placeholder={t('contact.form.email')} required />
         </div>
 
         <div className="row">
-          <label htmlFor="msg">Message</label>
-          <textarea id="msg" name="msg" rows={5} placeholder="Subject" required></textarea>
+          <label htmlFor="msg">{t('contact.form.message')}</label>
+          <textarea id="msg" name="msg" rows={5} placeholder={t('contact.form.message')} required></textarea>
         </div>
 
         <button className="btn" type="submit" disabled={isSubmitting}>
-          Send
+          {t('contact.form.send')}
         </button>
       </form>
 
       <p style={{marginTop: '24px', textAlign: 'center'}}>
-        thanks for reaching out
+        {t('contact.thanks')}
       </p>
     </div>
   );

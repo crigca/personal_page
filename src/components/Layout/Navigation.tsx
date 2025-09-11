@@ -1,10 +1,12 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import LanguageSelector from '../UI/LanguageSelector';
+import useTranslation from '../../hooks/useTranslation';
 import './Navigation.css';
 
 const Navigation: React.FC = () => {
   const location = useLocation();
+  const { t } = useTranslation();
 
   const isActive = (path: string) => {
     return location.pathname === path;
@@ -20,7 +22,7 @@ const Navigation: React.FC = () => {
               to="/" 
               className={isActive('/') ? 'is-active' : ''}
             >
-              Home
+              {t('nav.home')}
             </Link>
           </li>
           <li>
@@ -28,7 +30,7 @@ const Navigation: React.FC = () => {
               to="/projects" 
               className={isActive('/projects') ? 'is-active' : ''}
             >
-              Projects
+              {t('nav.projects')}
             </Link>
           </li>
           <li>
@@ -36,7 +38,7 @@ const Navigation: React.FC = () => {
               to="/contact" 
               className={isActive('/contact') ? 'is-active' : ''}
             >
-              Contact
+              {t('nav.contact')}
             </Link>
           </li>
           <li>
@@ -44,7 +46,7 @@ const Navigation: React.FC = () => {
               to="/resume" 
               className={isActive('/resume') ? 'is-active' : ''}
             >
-              Resume
+              {t('nav.resume')}
             </Link>
           </li>
         </ul>
