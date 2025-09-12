@@ -25,6 +25,11 @@ const Projects: React.FC = () => {
               <span className="tag">PostgreSQL</span>
               <span className="tag">MongoDB</span>
             </div>
+            <div className="btns">
+              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+                {t('projects.viewProject')}
+              </a>
+            </div>
           </article>
 
           <article className="card">
@@ -35,6 +40,11 @@ const Projects: React.FC = () => {
               <span className="tag">MySql</span>
               <span className="tag">Next.js</span>
             </div>
+            <div className="btns">
+              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+                {t('projects.viewProject')}
+              </a>
+            </div>
           </article>
 
           <article className="card">
@@ -44,6 +54,11 @@ const Projects: React.FC = () => {
               <span className="tag">TypeScript</span>
               <span className="tag">OPP</span>
               <span className="tag">Node.js</span>
+            </div>
+            <div className="btns">
+              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+                {t('projects.viewProject')}
+              </a>
             </div>
           </article>
 
@@ -56,6 +71,11 @@ const Projects: React.FC = () => {
               <span className="tag">JWT</span>
               <span className="tag">Stripe</span>
             </div>
+            <div className="btns">
+              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+                {t('projects.viewProject')}
+              </a>
+            </div>
           </article>
 
           <article className="card">
@@ -67,6 +87,11 @@ const Projects: React.FC = () => {
               <span className="tag">MongoDB</span>
               <span className="tag">Express</span>
             </div>
+            <div className="btns">
+              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+                {t('projects.viewProject')}
+              </a>
+            </div>
           </article>
 
           <article className="card">
@@ -77,6 +102,11 @@ const Projects: React.FC = () => {
               <span className="tag">Chart.js</span>
               <span className="tag">API REST</span>
               <span className="tag">CSS Grid</span>
+            </div>
+            <div className="btns">
+              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+                {t('projects.viewProject')}
+              </a>
             </div>
           </article>
         </div>

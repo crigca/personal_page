@@ -106,6 +106,10 @@ const translations: Translations = {
     en: 'Interactive weather dashboard with location-based forecasts, charts, and weather alerts using external APIs.',
     es: 'Dashboard interactivo del clima con pronósticos basados en ubicación, gráficos y alertas climáticas usando APIs externas.'
   },
+  'projects.viewProject': {
+    en: 'View Project',
+    es: 'Ver Proyecto'
+  },
 
   // Contact page
   'contact.title': {

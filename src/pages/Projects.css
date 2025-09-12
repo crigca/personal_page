@@ -17,6 +17,8 @@
   padding: 18px; 
   background: #121212; 
   transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
 }
 
 .card:hover {
@@ -44,4 +46,17 @@
   color: var(--accent); 
   text-transform: uppercase; 
   letter-spacing: 1px; 
+}
+
+/* Button styling for project cards */
+.card .btns {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.card .btn {
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 13px;
+  text-align: center;
 }
