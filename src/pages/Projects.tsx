@@ -26,9 +26,9 @@ const Projects: React.FC = () => {
               <span className="tag">MongoDB</span>
             </div>
             <div className="btns">
-              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+              <button className="btn download" onClick={() => console.log('Project clicked')}>
                 {t('projects.viewProject')}
-              </a>
+              </button>
             </div>
           </article>
 
@@ -41,9 +41,9 @@ const Projects: React.FC = () => {
               <span className="tag">Next.js</span>
             </div>
             <div className="btns">
-              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+              <button className="btn download" onClick={() => console.log('Project clicked')}>
                 {t('projects.viewProject')}
-              </a>
+              </button>
             </div>
           </article>
 
@@ -56,9 +56,9 @@ const Projects: React.FC = () => {
               <span className="tag">Node.js</span>
             </div>
             <div className="btns">
-              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+              <button className="btn download" onClick={() => console.log('Project clicked')}>
                 {t('projects.viewProject')}
-              </a>
+              </button>
             </div>
           </article>
 
@@ -72,9 +72,9 @@ const Projects: React.FC = () => {
               <span className="tag">Stripe</span>
             </div>
             <div className="btns">
-              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+              <button className="btn download" onClick={() => console.log('Project clicked')}>
                 {t('projects.viewProject')}
-              </a>
+              </button>
             </div>
           </article>
 
@@ -88,9 +88,9 @@ const Projects: React.FC = () => {
               <span className="tag">Express</span>
             </div>
             <div className="btns">
-              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+              <button className="btn download" onClick={() => console.log('Project clicked')}>
                 {t('projects.viewProject')}
-              </a>
+              </button>
             </div>
           </article>
 
@@ -104,9 +104,9 @@ const Projects: React.FC = () => {
               <span className="tag">CSS Grid</span>
             </div>
             <div className="btns">
-              <a className="btn download" href="#" target="_blank" rel="noopener noreferrer">
+              <button className="btn download" onClick={() => console.log('Project clicked')}>
                 {t('projects.viewProject')}
-              </a>
+              </button>
             </div>
           </article>
         </div>
