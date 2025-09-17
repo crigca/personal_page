@@ -33,8 +33,8 @@ const Projects: React.FC = () => {
             </div>
             {/* Botón para ver proyecto */}
             <div className="btns">
-              <button className="btn download" onClick={() => console.log('Project clicked')}>
-                {t('projects.viewProject')}
+              <button className="btn download disabled" onClick={() => {}}>
+                {t('projects.underConstruction')}
               </button>
             </div>
           </article>

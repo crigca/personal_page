@@ -121,6 +121,10 @@ const translations: Translations = {
     en: 'View Project',
     es: 'Ver Proyecto'
   },
+  'projects.underConstruction': {
+    en: 'Under Construction',
+    es: 'En Construcción'
+  },
 
   // Página de contacto
   'contact.title': {
