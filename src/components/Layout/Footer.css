@@ -1,6 +1,6 @@
-/* =====================================================
+/* ========================================
    FOOTER
-   ===================================================== */
+   ======================================== */
 footer { 
   text-align: center; 
   padding: 48px 20px; 
@@ -20,8 +20,9 @@ footer {
   transition: color 0.3s; 
 }
 
-.social-links a:hover { 
-  color: var(--accent); 
+/* Estado hover de links sociales */
+.social-links a:hover {
+  color: var(--accent);
 }
 
 .social-links svg {

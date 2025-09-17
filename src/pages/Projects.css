@@ -1,13 +1,13 @@
-/* =====================================================
-   PROJECTS PAGE
-   ===================================================== */
+/* ========================================
+   PÁGINA DE PROYECTOS
+   ======================================== */
 .page-header { 
   min-height: 40vh; 
 }
 
-/* =====================================================
-   PROJECT CARDS
-   ===================================================== */
+/* ========================================
+   TARJETAS DE PROYECTOS
+   ======================================== */
 .cards { 
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
 }
@@ -21,6 +21,7 @@
   flex-direction: column;
 }
 
+/* Estado hover de tarjetas */
 .card:hover {
   border-color: var(--accent);
   transform: translateY(-3px);
@@ -48,7 +49,7 @@
   letter-spacing: 1px; 
 }
 
-/* Button styling for project cards */
+/* Estilos de botones para tarjetas de proyecto */
 .card .btns {
   margin-top: auto;
   padding-top: 16px;

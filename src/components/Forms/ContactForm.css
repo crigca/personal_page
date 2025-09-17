@@ -1,6 +1,6 @@
-/* =====================================================
+/* ========================================
    CONTACT FORM
-   ===================================================== */
+   ======================================== */
 
 .contact-form { 
   max-width: 680px; 
@@ -31,7 +31,8 @@
   transition: all 0.3s;
 }
 
-.contact-form input:focus, 
+/* Estado focus de campos */
+.contact-form input:focus,
 .contact-form textarea:focus {
   border-color: var(--accent);
   box-shadow: 0 0 0 2px rgba(0,255,65,.12);

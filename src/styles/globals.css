@@ -1,6 +1,6 @@
-/* =====================================================
-   GLOBAL VARIABLES
-   ===================================================== */
+/* ========================================
+   VARIABLES GLOBALES
+   ======================================== */
 :root {
   --bg: #0b0b0b;
   --panel: #171717;
@@ -10,9 +10,9 @@
   --accent: #00ff41;
 }
 
-/* =====================================================
-   RESET Y BASE
-   ===================================================== */
+/* ========================================
+   RESET Y ESTILOS BASE
+   ======================================== */
 *, *::before, *::after { 
   box-sizing: border-box; 
 }
@@ -30,16 +30,16 @@ body {
   line-height: 1.6;
 }
 
-/* Main Container */
-.wrap { 
-  max-width: 1100px; 
-  margin: 0 auto; 
-  padding: 16px 20px; 
+/* Container principal para contenido */
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 20px;
 }
 
-/* =====================================================
-   BUTTONS
-   ===================================================== */
+/* ========================================
+   BOTONES
+   ======================================== */
 .btns { 
   display: flex; 
   gap: 12px; 
@@ -60,20 +60,22 @@ body {
   transition: all 0.3s;
 }
 
-.btn:hover { 
-  border-color: var(--accent); 
-  color: #000; 
-  background: var(--accent); 
+/* Estado hover del botón */
+.btn:hover {
+  border-color: var(--accent);
+  color: #000;
+  background: var(--accent);
 }
 
+/* Estado hover específico para botón de descarga */
 .btn.download:hover {
   box-shadow: 0 0 8px var(--accent);
   transform: translateY(-2px);
 }
 
-/* =====================================================
-   SECTIONS
-   ===================================================== */
+/* ========================================
+   SECCIONES
+   ======================================== */
 section {
   padding: 64px 20px;
   border-top: 1px solid var(--line);
@@ -107,9 +109,9 @@ h2 {
   gap: 20px; 
 }
 
-/* =====================================================    
-   RESPONSIVE    
-   ===================================================== */
+/* ========================================
+   RESPONSIVE - TABLETS
+   ======================================== */
 
 @media (max-width: 800px) {
   .about, .skills, .cards {
@@ -125,6 +127,7 @@ h2 {
   }
 }
 
+/* Responsive - móviles */
 @media (max-width: 480px) {
   .wrap {
     padding: 12px 15px;

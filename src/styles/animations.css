@@ -1,8 +1,8 @@
-/* =====================================================
-   ANIMATIONS
-   ===================================================== */
+/* ========================================
+   ANIMACIONES
+   ======================================== */
 
-/* Typewriter cursor */
+/* Cursor de máquina de escribir */
 .typewriter-cursor::after {
   content: "";
   position: absolute;
@@ -19,7 +19,7 @@
   50% { opacity: 0; } 
 }
 
-/* Scanline Animation */
+/* Animación de línea de escaneo */
 .scanline {
   position: fixed;
   left: 0;
@@ -66,7 +66,7 @@
   100%         { top: 50vh; opacity: 1; }
 }
 
-/* Matrix Notifications */
+/* Notificaciones estilo Matrix */
 .matrix-notification {
   position: fixed;
   top: 50%;

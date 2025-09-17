@@ -1,15 +1,18 @@
 import { useLanguage } from '../contexts/LanguageContext';
 
+// Tipo para definir los idiomas soportados
 type Language = 'en' | 'es';
 
+// Interfaz para la estructura de traducciones
 interface Translations {
   [key: string]: {
     [key in Language]: string;
   };
 }
 
+// Objeto que contiene todas las traducciones del sitio
 const translations: Translations = {
-  // Navigation
+  // Navegación
   'nav.home': {
     en: 'Home',
     es: 'Inicio'
@@ -27,7 +30,7 @@ const translations: Translations = {
     es: 'CV'
   },
 
-  // Home page
+  // Página de inicio
   'home.title': {
     en: 'Software Developer',
     es: 'Desarrollador de Software'
@@ -49,7 +52,7 @@ const translations: Translations = {
     es: 'Soy una persona divertida, responsable y realista, enfocada en procesos y resultados. Me gustan las cosas claras y simples. Me siento cómodo trabajando en equipos multidisciplinarios, donde puedo aprender y contribuir desde diferentes perspectivas. Soy curioso, directo, y tengo un interés genuino en la mejora continua.'
   },
 
-  // Projects page
+  // Página de proyectos
   'projects.title': {
     en: 'Projects',
     es: 'Proyectos'
@@ -79,39 +82,47 @@ const translations: Translations = {
     es: 'Backend de Casino'
   },
   'projects.casino.description': {
-    en: 'TypeScript OOP backend that simulates a casino (roulette, slots, blackjack), bankroll management, and testable services.',
-    es: 'Backend TypeScript OOP que simula un casino (ruleta, slots, blackjack), gestión de bankroll y servicios testeables.'
+    en: 'Object-oriented backend that simulates casino games including Blackjack, Sicbo, and Slot Machine using Node.js and TypeScript.',
+    es: 'Backend orientado a objetos que simula juegos de casino incluyendo Blackjack, Sicbo y Slot Machine usando Node.js y TypeScript.'
   },
   'projects.ecommerce.title': {
-    en: 'E-commerce API',
-    es: 'API E-commerce'
+    en: 'Supermarket Website',
+    es: 'Web para Supermercado'
   },
   'projects.ecommerce.description': {
-    en: 'RESTful API for an e-commerce platform with authentication, product management, shopping cart, and payment integration.',
-    es: 'API RESTful para plataforma e-commerce con autenticación, gestión de productos, carrito de compras e integración de pagos.'
+    en: 'Simple e-commerce website for a local supermarket with product catalog, shopping cart functionality, and integrated chatbot for customer support.',
+    es: 'Sitio web e-commerce sencillo para un supermercado local con catálogo de productos, funcionalidad de carrito de compras y chatbot integrado para atención al cliente.'
   },
   'projects.taskManager.title': {
-    en: 'Task Management App',
-    es: 'App Gestión de Tareas'
+    en: 'Single Song Page',
+    es: 'Página de una Canción'
   },
   'projects.taskManager.description': {
-    en: 'Full-stack task management application with real-time updates, team collaboration, and deadline tracking.',
-    es: 'Aplicación full-stack de gestión de tareas con actualizaciones en tiempo real, colaboración en equipo y seguimiento de fechas límite.'
+    en: 'Interactive website featuring a YouTube song with language switching and dark mode functionality. A beginner-friendly project showcasing front-end fundamentals.',
+    es: 'Sitio web interactivo con una canción de YouTube que incluye cambio de idioma y modo oscuro. Proyecto principiante que muestra fundamentos de front-end.'
   },
-  'projects.weather.title': {
-    en: 'Weather Dashboard',
-    es: 'Dashboard del Clima'
+  'projects.gymPlanner.title': {
+    en: 'Gym Planner',
+    es: 'Planificador de  Gimnasio'
   },
-  'projects.weather.description': {
-    en: 'Interactive weather dashboard with location-based forecasts, charts, and weather alerts using external APIs.',
-    es: 'Dashboard interactivo del clima con pronósticos basados en ubicación, gráficos y alertas climáticas usando APIs externas.'
+  'projects.gymPlanner.description': {
+    en: 'Simple app for gym instructors to organize and assign weekly workout routines for their students.',
+    es: 'Aplicación sencilla para que los instructores de gimnasio organicen y asignen rutinas de ejercicios semanales a sus alumnos.'
+  },
+  'projects.todoList.title': {
+    en: 'To Do List',
+    es: 'Lista de Tareas'
+  },
+  'projects.todoList.description': {
+    en: 'Simple and clean task management application to add, complete, and delete daily tasks with local storage functionality.',
+    es: 'Aplicación simple y limpia para gestionar tareas diarias con funciones para agregar, completar y eliminar tareas con almacenamiento local.'
   },
   'projects.viewProject': {
     en: 'View Project',
     es: 'Ver Proyecto'
   },
 
-  // Contact page
+  // Página de contacto
   'contact.title': {
     en: 'Contact',
     es: 'Contacto'
@@ -157,7 +168,7 @@ const translations: Translations = {
     es: 'gracias por contactarme'
   },
 
-  // Resume page
+  // Página de currículum
   'resume.title': {
     en: 'Resume',
     es: 'Currículum'
@@ -188,13 +199,16 @@ const translations: Translations = {
   },
   'resume.summary.p4': {
     en: "I'm a proactive person with a problem-solving mindset, capable of working independently and under pressure. I have a genuine interest in blockchain, financial markets, and continuous learning.",
-    es: 'Soy una persona proactiva con mentalidad de resolución de problemas, capaz de trabajar independientemente y bajo presión. Tengo un interés genuino en blockchain, mercados financieros y aprendizaje continuo.'
+    es: 'Soy una persona proactiva con vocacion para la resolución de problemas, capaz de trabajar independientemente y bajo presión. Tengo un interés genuino en blockchain, mercados financieros y aprendizaje continuo.'
   }
 };
 
+// Hook personalizado para manejar traducciones
 const useTranslation = () => {
+  // Obtener el idioma actual del contexto
   const { currentLang } = useLanguage();
 
+  // Función para obtener traducción por clave
   const t = (key: string): string => {
     const translation = translations[key];
     if (!translation) {

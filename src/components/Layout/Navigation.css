@@ -1,6 +1,6 @@
-/* =====================================================
-   NAVIGATION
-   ===================================================== */
+/* ========================================
+   NAVEGACIÓN
+   ======================================== */
 nav {
   position: sticky;
   top: 0;
@@ -34,7 +34,8 @@ nav {
   transition: color 0.3s;
 }
 
-.menu a:hover, 
-.menu a.is-active { 
-  color: var(--accent); 
+/* Estado hover y activo de links */
+.menu a:hover,
+.menu a.is-active {
+  color: var(--accent);
 }

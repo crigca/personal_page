@@ -1,25 +1,30 @@
 import React from 'react';
 import './Footer.css';
 
+// Función para renderizar el footer con redes sociales
 const Footer: React.FC = () => {
   return (
     <footer id="contact">
+      {/* Título estilo código */}
       <p>{'// Social \\\\'}</p>
+      {/* Container de links sociales */}
       <div className="social-links">
-        <a 
-          href="https://www.linkedin.com/in/cristian-calvo80" 
-          target="_blank" 
-          rel="noopener noreferrer" 
+        {/* Link a LinkedIn */}
+        <a
+          href="https://www.linkedin.com/in/cristian-calvo80"
+          target="_blank"
+          rel="noopener noreferrer"
           aria-label="LinkedIn"
         >
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
             <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.1c.5-.9 1.8-2.2 3.9-2.2 4.2 0 5 2.8 5 6.5V24h-4v-7.5c0-1.8 0-4-2.5-4s-2.9 2-2.9 3.9V24h-4V8z"/>
           </svg>
         </a>
-        <a 
-          href="https://github.com/crigca" 
-          target="_blank" 
-          rel="noopener noreferrer" 
+        {/* Link a GitHub */}
+        <a
+          href="https://github.com/crigca"
+          target="_blank"
+          rel="noopener noreferrer"
           aria-label="GitHub"
         >
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
