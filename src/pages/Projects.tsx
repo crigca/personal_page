@@ -144,6 +144,41 @@ const Projects: React.FC = () => {
               </button>
             </div>
           </article>
+
+          {/* Proyecto: Car Check */}
+          <article className="card">
+            <h3>{t('projects.carCheck.title')}</h3>
+            <p>{t('projects.carCheck.description')}</p>
+            <div className="tech">
+              <span className="tag">Nest.js</span>
+              <span className="tag">SQL</span>
+              <span className="tag">Netlify</span>
+              <span className="tag">HTML5</span>
+              <span className="tag">CSS3</span>
+            </div>
+            <div className="btns">
+              <button className="btn download disabled" onClick={() => {}}>
+                {t('projects.underConstruction')}
+              </button>
+            </div>
+          </article>
+
+          {/* Proyecto: Cocktail API */}
+          <article className="card">
+            <h3>{t('projects.cocktailApi.title')}</h3>
+            <p>{t('projects.cocktailApi.description')}</p>
+            <div className="tech">
+              <span className="tag">HTML5</span>
+              <span className="tag">CSS3</span>
+              <span className="tag">JavaScript</span>
+              <span className="tag">Netlify</span>
+            </div>
+            <div className="btns">
+              <button className="btn download" onClick={() => window.open('https://thecocktailapi.netlify.app/', '_blank')}>
+                {t('projects.viewProject')}
+              </button>
+            </div>
+          </article>
         </div>
       </section>
     </>

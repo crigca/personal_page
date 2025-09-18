@@ -117,6 +117,22 @@ const translations: Translations = {
     en: 'Simple and clean task management application to add, complete, and delete daily tasks with local storage functionality.',
     es: 'Aplicación simple y limpia para gestionar tareas diarias con funciones para agregar, completar y eliminar tareas con almacenamiento local.'
   },
+  'projects.carCheck.title': {
+    en: 'Car Check',
+    es: 'Car Check'
+  },
+  'projects.carCheck.description': {
+    en: 'Vehicle inspection and maintenance tracking system built with modern backend architecture and database design.',
+    es: 'Sistema de inspección y seguimiento de mantenimiento vehicular construido con arquitectura backend moderna y diseño de base de datos.'
+  },
+  'projects.cocktailApi.title': {
+    en: 'Cocktail API',
+    es: 'API de Cócteles'
+  },
+  'projects.cocktailApi.description': {
+    en: 'Frontend application that consumes a cocktail API to display recipes and ingredients with a clean, responsive interface.',
+    es: 'Aplicación frontend que consume una API de cócteles para mostrar recetas e ingredientes con una interfaz limpia y responsiva.'
+  },
   'projects.viewProject': {
     en: 'View Project',
     es: 'Ver Proyecto'
