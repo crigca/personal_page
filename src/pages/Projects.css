@@ -53,6 +53,9 @@
 .card .btns {
   margin-top: auto;
   padding-top: 16px;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
 }
 
 .card .btn {
@@ -60,4 +63,22 @@
   padding: 14px 20px;
   font-size: 13px;
   text-align: center;
+}
+
+/* Botón de GitHub */
+.card .btn.github {
+  background: #24292e;
+  border: 1px solid #333;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.card .btn.github:hover {
+  background: #333;
+  border-color: var(--accent);
+  transform: translateY(-2px);
 }
