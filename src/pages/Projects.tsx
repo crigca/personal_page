@@ -40,8 +40,8 @@ const Projects: React.FC = () => {
             </div>
             {/* Botón para ver proyecto */}
             <div className="btns">
-              <button className="btn download disabled" onClick={() => {}}>
-                {t('projects.underConstruction')}
+              <button className="btn download" onClick={() => window.open('https://vibra-kohl.vercel.app/', '_blank')}>
+                {t('projects.viewProject')}
               </button>
               <button className="btn github" onClick={() => window.open('https://github.com/crigca/music-player-ai', '_blank')}>
                 <GitHubIcon />

@@ -62,12 +62,12 @@ const translations: Translations = {
     es: 'Una breve selección de trabajos y experimentos...'
   },
   'projects.musicPlayer.title': {
-    en: 'Music Player + AI',
-    es: 'Reproductor Musical + IA'
+    en: 'Vibra - Music & AI',
+    es: 'Vibra - Música & IA'
   },
   'projects.musicPlayer.description': {
-    en: 'App that plays music from YouTube and generates AI images based on each song. Backend in NestJS. Includes a React form for user input/prompts.',
-    es: 'App que reproduce música de YouTube y genera imágenes con IA basadas en cada canción. Backend en NestJS. Incluye formulario React para input/prompts del usuario.'
+    en: 'Music streaming app that plays YouTube songs and generates AI artwork for each track. Built with React and NestJS.',
+    es: 'App de streaming musical que reproduce canciones de YouTube y genera arte con IA para cada canción. Construida con React y NestJS.'
   },
   'projects.checkManager.title': {
     en: 'Check Manager',
@@ -214,8 +214,8 @@ const translations: Translations = {
     es: 'Me especializo en JavaScript, TypeScript, Node.js y React, con conocimientos en desarrollo de APIs RESTful, NestJS y bases de datos. Familiarizado con metodologías ágiles (Scrum), principios SOLID y herramientas como Docker, Linux y GitHub.'
   },
   'resume.summary.p3': {
-    en: "I've developed notable projects such as a CRUD application for check management using NestJS and PostgreSQL. Currently training in soft skills like complex problem solving, while also self-studying Solidity for blockchain development.",
-    es: 'He desarrollado proyectos notables como una aplicación CRUD para gestión de cheques usando NestJS y PostgreSQL. Actualmente entrenando en habilidades blandas como resolución de problemas complejos, mientras también auto-estudio Solidity para desarrollo blockchain.'
+    en: "I've developed notable projects such as a CRUD application for check management using NestJS and PostgreSQL. Currently training in soft skills like complex problem solving.",
+    es: 'He desarrollado proyectos notables como una aplicación CRUD para gestión de cheques usando NestJS y PostgreSQL. Actualmente entrenando en habilidades blandas como resolución de problemas complejos.'
   },
   'resume.summary.p4': {
     en: "I'm a proactive person with a problem-solving mindset, capable of working independently and under pressure. I have a genuine interest in blockchain, financial markets, and continuous learning.",

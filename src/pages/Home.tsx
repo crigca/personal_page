@@ -69,7 +69,7 @@ const Home: React.FC = () => {
               <div className="skill">Docker</div>
               <div className="skill">AWS</div>
               <div className="skill">Github</div>
-              <div className="skill">Solidity</div>
+              <div className="skill">Linux</div>
             </div>
           </div>
         </div>
