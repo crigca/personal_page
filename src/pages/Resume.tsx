@@ -13,7 +13,6 @@ const Resume: React.FC = () => {
   // Función para manejar descarga del CV
   const handleDownload = () => {
     showNotification('SUCCESS', t('resume.downloadSuccess'));
-    console.log('CV downloaded by user');
   };
 
   return (
@@ -56,9 +55,6 @@ const Resume: React.FC = () => {
             <p>
               {t('resume.summary.p4')}
             </p>
-          </div>
-          <div>
-
           </div>
         </div>
       </section>

@@ -27,6 +27,65 @@ const Projects: React.FC = () => {
       {/* Grid de tarjetas de proyectos */}
       <section>
         <div className="wrap grid cards">
+          {/* Proyecto: Frente de Acero */}
+          <article className="card">
+            <h3>{t('projects.frenteDeAcero.title')}</h3>
+            <p>{t('projects.frenteDeAcero.description')}</p>
+            <div className="tech">
+              <span className="tag">HTML5</span>
+              <span className="tag">JavaScript</span>
+              <span className="tag">Vercel</span>
+            </div>
+            <div className="btns">
+              <button className="btn download" onClick={() => window.open('https://frente-de-acero.vercel.app/', '_blank')}>
+                {t('projects.viewProject')}
+              </button>
+              <button className="btn github" onClick={() => window.open('https://github.com/crigca/frente-de-acero', '_blank')}>
+                <GitHubIcon />
+                GitHub
+              </button>
+            </div>
+          </article>
+
+          {/* Proyecto: Pernos A-N */}
+          <article className="card">
+            <h3>{t('projects.pernosan.title')}</h3>
+            <p>{t('projects.pernosan.description')}</p>
+            <div className="tech">
+              <span className="tag">TypeScript</span>
+              <span className="tag">Vercel</span>
+            </div>
+            <div className="btns">
+              <button className="btn download" onClick={() => window.open('https://pernosan.vercel.app/', '_blank')}>
+                {t('projects.viewProject')}
+              </button>
+              <button className="btn github" onClick={() => window.open('https://github.com/crigca/pernos-a-n', '_blank')}>
+                <GitHubIcon />
+                GitHub
+              </button>
+            </div>
+          </article>
+
+          {/* Proyecto: Kitau */}
+          <article className="card">
+            <h3>{t('projects.kitau.title')}</h3>
+            <p>{t('projects.kitau.description')}</p>
+            <div className="tech">
+              <span className="tag">TypeScript</span>
+              <span className="tag">PostgreSQL</span>
+              <span className="tag">Anthropic</span>
+              <span className="tag">Vercel</span>
+              <span className="tag">Railway</span>
+              <span className="tag">Mercado Pago</span>
+              <span className="tag">Resend</span>
+            </div>
+            <div className="btns">
+              <button className="btn download" onClick={() => window.open('https://kitauapp.com/', '_blank')}>
+                {t('projects.viewProject')}
+              </button>
+            </div>
+          </article>
+
           {/* Proyecto: Music Player + AI */}
           <article className="card">
             <h3>{t('projects.musicPlayer.title')}</h3>

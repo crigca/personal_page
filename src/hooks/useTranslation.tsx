@@ -52,6 +52,36 @@ const translations: Translations = {
     es: 'Soy una persona divertida, responsable y realista, enfocada en procesos y resultados. Me gustan las cosas claras y simples. Me siento cómodo trabajando en equipos multidisciplinarios, donde puedo aprender y contribuir desde diferentes perspectivas. Soy curioso, directo, y tengo un interés genuino en la mejora continua.'
   },
 
+  // Frente de Acero
+  'projects.frenteDeAcero.title': {
+    en: 'Frente de Acero — Strategy Game',
+    es: 'Frente de Acero — Juego de Estrategia'
+  },
+  'projects.frenteDeAcero.description': {
+    en: 'Real-time hex strategy game playable in the browser against AI. 20 maps, no install, no connection needed.',
+    es: 'Juego de estrategia de hexágonos en tiempo real para jugar en el navegador contra la IA. 20 mapas, sin instalación ni conexión.'
+  },
+
+  // Pernos A-N
+  'projects.pernosan.title': {
+    en: 'Pernos A-N — Hitch Pins',
+    es: 'Pernos A-N — Pernos de Enganche'
+  },
+  'projects.pernosan.description': {
+    en: 'Landing page for a handmade hitch pin business in Ayacucho, Buenos Aires. Products sold through Mercado Libre.',
+    es: 'Landing page para un negocio de pernos de enganche hechos a mano en Ayacucho, Buenos Aires. Ventas por Mercado Libre.'
+  },
+
+  // Kitau
+  'projects.kitau.title': {
+    en: 'Kitau — Smart Invoice Tracker',
+    es: 'Kitau — Tu libreta de cuentas, inteligente'
+  },
+  'projects.kitau.description': {
+    en: 'SaaS for businesses that sell on credit. Scan invoices with AI, track who owes you, and chat with Kita to manage your collections.',
+    es: 'SaaS para negocios que venden y cobran después. Cargá facturas con IA, seguí quién te debe y chateá con Kita para gestionar tus cobros.'
+  },
+
   // Página de proyectos
   'projects.title': {
     en: 'Projects',
