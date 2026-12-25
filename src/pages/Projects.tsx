@@ -102,7 +102,7 @@ const Projects: React.FC = () => {
               <button className="btn download" onClick={() => window.open('https://vibra-kohl.vercel.app/', '_blank')}>
                 {t('projects.viewProject')}
               </button>
-              <button className="btn github" onClick={() => window.open('https://github.com/crigca/music-player-ai', '_blank')}>
+              <button className="btn github" onClick={() => window.open('https://github.com/crigca/repo-back-Vibra', '_blank')}>
                 <GitHubIcon />
                 GitHub
               </button>
@@ -251,10 +251,10 @@ const Projects: React.FC = () => {
               <span className="tag">CSS3</span>
             </div>
             <div className="btns">
-              <button className="btn download disabled" onClick={() => {}}>
-                {t('projects.underConstruction')}
+              <button className="btn download" onClick={() => window.open('https://car-checker-car.vercel.app/', '_blank')}>
+                {t('projects.viewProject')}
               </button>
-              <button className="btn github" onClick={() => window.open('https://github.com/crigca/car-check', '_blank')}>
+              <button className="btn github" onClick={() => window.open('https://github.com/crigca/carChecker', '_blank')}>
                 <GitHubIcon />
                 GitHub
               </button>

@@ -152,8 +152,8 @@ const translations: Translations = {
     es: 'Car Check'
   },
   'projects.carCheck.description': {
-    en: 'Vehicle inspection and maintenance tracking system built with modern backend architecture and database design.',
-    es: 'Sistema de inspección y seguimiento de mantenimiento vehicular construido con arquitectura backend moderna y diseño de base de datos.'
+    en: 'React application to register and track maintenance records for up to 3 vehicles. Feature-based architecture with TypeScript and local storage.',
+    es: 'Aplicación React para registrar y hacer seguimiento del mantenimiento de hasta 3 vehículos. Arquitectura feature-based con TypeScript y almacenamiento local.'
   },
   'projects.cocktailApi.title': {
     en: 'Cocktail API',
